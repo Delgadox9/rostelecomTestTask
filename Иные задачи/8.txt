@@ -1,0 +1,4 @@
+SELECT *
+FROM public."uploadLog"
+WHERE public."uploadLog"."createdAt" >= DATE_TRUNC('month', CURRENT_DATE)
+    AND public."uploadLog"."createdAt" < DATE_TRUNC('month', CURRENT_DATE) + INTERVAL '1 month';
